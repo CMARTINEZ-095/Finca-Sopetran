@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Control de cuotas - Finca</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Finca</p>
+        <h1>Control de cuotas</h1>
+        <p>Cuota fija por persona: <strong>$120.000 COP</strong></p>
+      </div>
+      <button id="exportarCsv" class="secondary">Exportar CSV</button>
+    </header>
+
+    <section class="cards" id="resumen"></section>
+
+    <section class="panel">
+      <h2 id="formTitle">Agregar persona</h2>
+      <form id="personaForm">
+        <input type="hidden" id="personaId" />
+        <label>Nombre completo
+          <input id="nombre" required placeholder="Ej: Juan Perez" />
+        </label>
+        <label>Telefono
+          <input id="telefono" placeholder="Ej: 3001234567" />
+        </label>
+        <label>Observaciones
+          <input id="observaciones" placeholder="Casa, lote, comentario..." />
+        </label>
+        <label class="check">
+          <input type="checkbox" id="pagado" />
+          Ya pago la cuota
+        </label>
+        <div class="actions">
+          <button type="submit">Guardar</button>
+          <button type="button" id="cancelar" class="secondary hidden">Cancelar edicion</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="listHeader">
+        <h2>Personas registradas</h2>
+        <input id="buscar" placeholder="Buscar persona..." />
+      </div>
+      <div class="tableWrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Telefono</th>
+              <th>Estado</th>
+              <th>Valor</th>
+              <th>Observaciones</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

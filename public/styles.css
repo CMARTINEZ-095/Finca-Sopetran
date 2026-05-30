@@ -1,0 +1,33 @@
+:root { font-family: Arial, sans-serif; color: #172033; background: #f3f6fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.container { max-width: 1100px; margin: 0 auto; padding: 24px; }
+.hero, .panel, .card { background: white; border-radius: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+.hero { padding: 28px; display: flex; justify-content: space-between; gap: 16px; align-items: center; margin-bottom: 20px; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; color: #5c6f91; font-weight: 700; margin: 0; }
+h1, h2 { margin: 6px 0 10px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin-bottom: 20px; }
+.card { padding: 18px; }
+.card span { display: block; color: #5c6f91; font-size: 14px; }
+.card strong { display: block; font-size: 24px; margin-top: 8px; }
+.panel { padding: 22px; margin-bottom: 20px; }
+form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+label { display: grid; gap: 6px; font-weight: 700; color: #33415c; }
+input { border: 1px solid #d8dfeb; border-radius: 12px; padding: 12px; font-size: 15px; }
+.check { display: flex; align-items: center; gap: 10px; }
+.check input { width: auto; }
+.actions { display: flex; gap: 10px; align-items: end; }
+button { border: 0; border-radius: 12px; padding: 12px 16px; background: #1e66f5; color: white; font-weight: 700; cursor: pointer; }
+button.secondary { background: #e9eef8; color: #172033; }
+button.danger { background: #d93025; }
+.hidden { display: none; }
+.listHeader { display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+.tableWrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 12px; border-bottom: 1px solid #edf1f7; vertical-align: middle; }
+th { color: #5c6f91; font-size: 13px; text-transform: uppercase; }
+.badge { border-radius: 999px; padding: 6px 10px; font-weight: 700; display: inline-block; }
+.pagado { background: #e6f7ed; color: #137333; }
+.pendiente { background: #fff3d8; color: #9a6100; }
+.rowActions { display: flex; gap: 8px; flex-wrap: wrap; }
+@media (max-width: 720px) { .hero, .listHeader { flex-direction: column; align-items: stretch; } form { grid-template-columns: 1fr; } }

@@ -1,0 +1,12 @@
+{
+  "name": "finca-crud-cuotas-sin-npm",
+  "version": "1.0.0",
+  "description": "CRUD de cuotas para finca sin dependencias npm",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["crud", "finca", "cuotas"],
+  "author": "",
+  "license": "MIT"
+}
