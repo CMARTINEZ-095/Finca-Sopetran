@@ -1,12 +1,24 @@
 {
   "name": "finca-crud-cuotas-sin-npm",
   "version": "1.0.0",
-  "description": "CRUD de cuotas para finca sin dependencias npm",
+  "description": "CRUD de cuotas para finca con PostgreSQL y Prisma",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "postinstall": "prisma generate"
   },
-  "keywords": ["crud", "finca", "cuotas"],
+  "keywords": [
+    "crud",
+    "finca",
+    "cuotas"
+  ],
   "author": "",
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
+    "dotenv": "^17.4.2",
+    "pg": "^8.21.0",
+    "prisma": "^7.8.0"
+  }
 }
